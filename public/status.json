@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T00:04:07.869Z",
+  "checkedAt": "2026-11-29T07:13:18.805Z",
   "notice": "Discord Bot・Rustサーバー・その他の停止中サービスは再開時期未定です。これらは本ページのHTTP監視対象に含みません。",
   "mainStatus": "https://status.dashcloudly.com/ja",
   "services": [
@@ -9,7 +9,7 @@
       "url": "https://english.dashcloudly.com/",
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 689,
+      "latencyMs": 615,
       "history": {
         "2026-10-21": {
           "up": 1,
@@ -207,7 +207,7 @@
           "maintenance": 0
         },
         "2026-11-29": {
-          "up": 1,
+          "up": 2,
           "down": 0,
           "maintenance": 0
         }
@@ -1007,6 +1007,11 @@
           "at": "2026-11-29T00:04:07.869Z",
           "status": "up",
           "ms": 689
+        },
+        {
+          "at": "2026-11-29T07:13:18.805Z",
+          "status": "up",
+          "ms": 615
         }
       ]
     },
@@ -1016,7 +1021,7 @@
       "url": "https://kobun.dashcloudly.com/",
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 642,
+      "latencyMs": 487,
       "history": {
         "2026-10-21": {
           "up": 1,
@@ -1214,7 +1219,7 @@
           "maintenance": 0
         },
         "2026-11-29": {
-          "up": 1,
+          "up": 2,
           "down": 0,
           "maintenance": 0
         }
@@ -2014,6 +2019,11 @@
           "at": "2026-11-29T00:04:07.869Z",
           "status": "up",
           "ms": 642
+        },
+        {
+          "at": "2026-11-29T07:13:18.805Z",
+          "status": "up",
+          "ms": 487
         }
       ]
     },
@@ -2222,7 +2232,7 @@
         },
         "2026-11-29": {
           "up": 0,
-          "down": 1,
+          "down": 2,
           "maintenance": 0
         }
       },
@@ -3021,6 +3031,11 @@
           "at": "2026-11-29T00:04:07.869Z",
           "status": "down",
           "ms": null
+        },
+        {
+          "at": "2026-11-29T07:13:18.805Z",
+          "status": "down",
+          "ms": null
         }
       ]
     },
@@ -3030,7 +3045,7 @@
       "url": "https://tanq.dashcloudly.com/",
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 818,
+      "latencyMs": 657,
       "history": {
         "2026-10-21": {
           "up": 1,
@@ -3228,7 +3243,7 @@
           "maintenance": 0
         },
         "2026-11-29": {
-          "up": 1,
+          "up": 2,
           "down": 0,
           "maintenance": 0
         }
@@ -4028,6 +4043,11 @@
           "at": "2026-11-29T00:04:07.869Z",
           "status": "up",
           "ms": 818
+        },
+        {
+          "at": "2026-11-29T07:13:18.805Z",
+          "status": "up",
+          "ms": 657
         }
       ]
     },
@@ -4037,7 +4057,7 @@
       "url": "https://dashcloudly.com/",
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 697,
+      "latencyMs": 596,
       "history": {
         "2026-10-21": {
           "up": 0,
@@ -4235,7 +4255,7 @@
           "maintenance": 0
         },
         "2026-11-29": {
-          "up": 1,
+          "up": 2,
           "down": 0,
           "maintenance": 0
         }
@@ -5035,6 +5055,11 @@
           "at": "2026-11-29T00:04:07.869Z",
           "status": "up",
           "ms": 697
+        },
+        {
+          "at": "2026-11-29T07:13:18.805Z",
+          "status": "up",
+          "ms": 596
         }
       ]
     },
@@ -5044,7 +5069,7 @@
       "url": "https://status.dashcloudly.com/ja",
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 786,
+      "latencyMs": 917,
       "history": {
         "2026-10-21": {
           "up": 1,
@@ -5242,7 +5267,7 @@
           "maintenance": 0
         },
         "2026-11-29": {
-          "up": 1,
+          "up": 2,
           "down": 0,
           "maintenance": 0
         }
@@ -6042,6 +6067,11 @@
           "at": "2026-11-29T00:04:07.869Z",
           "status": "up",
           "ms": 786
+        },
+        {
+          "at": "2026-11-29T07:13:18.805Z",
+          "status": "up",
+          "ms": 917
         }
       ]
     }
