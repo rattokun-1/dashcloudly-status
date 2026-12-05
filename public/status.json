@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T09:51:53.669Z",
+  "checkedAt": "2026-12-05T18:31:27.120Z",
   "notice": "Discord Bot・Rustサーバー・その他の停止中サービスは再開時期未定です。これらは本ページのHTTP監視対象に含みません。",
   "mainStatus": "https://status.dashcloudly.com/ja",
   "services": [
@@ -8,8 +8,8 @@
       "name": "英単語学習",
       "url": "https://english.dashcloudly.com/",
       "status": "down",
-      "httpStatus": 520,
-      "latencyMs": 534,
+      "httpStatus": null,
+      "latencyMs": null,
       "history": {
         "2026-10-21": {
           "up": 1,
@@ -238,7 +238,7 @@
         },
         "2026-12-05": {
           "up": 0,
-          "down": 2,
+          "down": 3,
           "maintenance": 0
         }
       },
@@ -1102,6 +1102,11 @@
           "at": "2026-12-05T09:51:53.669Z",
           "status": "down",
           "ms": 534
+        },
+        {
+          "at": "2026-12-05T18:31:27.120Z",
+          "status": "down",
+          "ms": null
         }
       ]
     },
@@ -1110,8 +1115,8 @@
       "name": "ことのは単語",
       "url": "https://kobun.dashcloudly.com/",
       "status": "down",
-      "httpStatus": 520,
-      "latencyMs": 523,
+      "httpStatus": null,
+      "latencyMs": null,
       "history": {
         "2026-10-21": {
           "up": 1,
@@ -1340,7 +1345,7 @@
         },
         "2026-12-05": {
           "up": 0,
-          "down": 2,
+          "down": 3,
           "maintenance": 0
         }
       },
@@ -2204,6 +2209,11 @@
           "at": "2026-12-05T09:51:53.669Z",
           "status": "down",
           "ms": 523
+        },
+        {
+          "at": "2026-12-05T18:31:27.120Z",
+          "status": "down",
+          "ms": null
         }
       ]
     },
@@ -2442,7 +2452,7 @@
         },
         "2026-12-05": {
           "up": 0,
-          "down": 2,
+          "down": 3,
           "maintenance": 0
         }
       },
@@ -3306,6 +3316,11 @@
           "at": "2026-12-05T09:51:53.669Z",
           "status": "down",
           "ms": null
+        },
+        {
+          "at": "2026-12-05T18:31:27.120Z",
+          "status": "down",
+          "ms": null
         }
       ]
     },
@@ -3315,7 +3330,7 @@
       "url": "https://tanq.dashcloudly.com/",
       "status": "down",
       "httpStatus": 520,
-      "latencyMs": 195,
+      "latencyMs": 525,
       "history": {
         "2026-10-21": {
           "up": 1,
@@ -3544,7 +3559,7 @@
         },
         "2026-12-05": {
           "up": 0,
-          "down": 2,
+          "down": 3,
           "maintenance": 0
         }
       },
@@ -4408,6 +4423,11 @@
           "at": "2026-12-05T09:51:53.669Z",
           "status": "down",
           "ms": 195
+        },
+        {
+          "at": "2026-12-05T18:31:27.120Z",
+          "status": "down",
+          "ms": 525
         }
       ]
     },
@@ -4417,7 +4437,7 @@
       "url": "https://dashcloudly.com/",
       "status": "down",
       "httpStatus": 503,
-      "latencyMs": 570,
+      "latencyMs": 567,
       "history": {
         "2026-10-21": {
           "up": 0,
@@ -4646,7 +4666,7 @@
         },
         "2026-12-05": {
           "up": 0,
-          "down": 2,
+          "down": 3,
           "maintenance": 0
         }
       },
@@ -5510,6 +5530,11 @@
           "at": "2026-12-05T09:51:53.669Z",
           "status": "down",
           "ms": 570
+        },
+        {
+          "at": "2026-12-05T18:31:27.120Z",
+          "status": "down",
+          "ms": 567
         }
       ]
     },
@@ -5519,7 +5544,7 @@
       "url": "https://status.dashcloudly.com/ja",
       "status": "down",
       "httpStatus": 404,
-      "latencyMs": 97,
+      "latencyMs": 128,
       "history": {
         "2026-10-21": {
           "up": 1,
@@ -5748,7 +5773,7 @@
         },
         "2026-12-05": {
           "up": 0,
-          "down": 2,
+          "down": 3,
           "maintenance": 0
         }
       },
@@ -6612,6 +6637,11 @@
           "at": "2026-12-05T09:51:53.669Z",
           "status": "down",
           "ms": 97
+        },
+        {
+          "at": "2026-12-05T18:31:27.120Z",
+          "status": "down",
+          "ms": 128
         }
       ]
     }
