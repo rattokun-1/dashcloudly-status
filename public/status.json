@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T15:41:15.541Z",
+  "checkedAt": "2026-12-17T19:59:52.176Z",
   "notice": "Discord Bot・Rustサーバー・その他の停止中サービスは再開時期未定です。これらは本ページのHTTP監視対象に含みません。",
   "mainStatus": "https://status.dashcloudly.com/ja",
   "services": [
@@ -9,7 +9,7 @@
       "url": "https://english.dashcloudly.com/",
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 671,
+      "latencyMs": 791,
       "history": {
         "2026-10-21": {
           "up": 1,
@@ -297,7 +297,7 @@
           "maintenance": 0
         },
         "2026-12-17": {
-          "up": 2,
+          "up": 3,
           "down": 1,
           "maintenance": 0
         }
@@ -1292,6 +1292,11 @@
           "at": "2026-12-17T15:41:15.541Z",
           "status": "up",
           "ms": 671
+        },
+        {
+          "at": "2026-12-17T19:59:52.176Z",
+          "status": "up",
+          "ms": 791
         }
       ]
     },
@@ -1301,7 +1306,7 @@
       "url": "https://kobun.dashcloudly.com/",
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 625,
+      "latencyMs": 706,
       "history": {
         "2026-10-21": {
           "up": 1,
@@ -1589,7 +1594,7 @@
           "maintenance": 0
         },
         "2026-12-17": {
-          "up": 2,
+          "up": 3,
           "down": 1,
           "maintenance": 0
         }
@@ -2584,6 +2589,11 @@
           "at": "2026-12-17T15:41:15.541Z",
           "status": "up",
           "ms": 625
+        },
+        {
+          "at": "2026-12-17T19:59:52.176Z",
+          "status": "up",
+          "ms": 706
         }
       ]
     },
@@ -2882,7 +2892,7 @@
         },
         "2026-12-17": {
           "up": 0,
-          "down": 3,
+          "down": 4,
           "maintenance": 0
         }
       },
@@ -3876,6 +3886,11 @@
           "at": "2026-12-17T15:41:15.541Z",
           "status": "down",
           "ms": null
+        },
+        {
+          "at": "2026-12-17T19:59:52.176Z",
+          "status": "down",
+          "ms": null
         }
       ]
     },
@@ -3885,7 +3900,7 @@
       "url": "https://tanq.dashcloudly.com/",
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 809,
+      "latencyMs": 897,
       "history": {
         "2026-10-21": {
           "up": 1,
@@ -4173,7 +4188,7 @@
           "maintenance": 0
         },
         "2026-12-17": {
-          "up": 2,
+          "up": 3,
           "down": 1,
           "maintenance": 0
         }
@@ -5168,6 +5183,11 @@
           "at": "2026-12-17T15:41:15.541Z",
           "status": "up",
           "ms": 809
+        },
+        {
+          "at": "2026-12-17T19:59:52.176Z",
+          "status": "up",
+          "ms": 897
         }
       ]
     },
@@ -5177,7 +5197,7 @@
       "url": "https://dashcloudly.com/",
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 729,
+      "latencyMs": 719,
       "history": {
         "2026-10-21": {
           "up": 0,
@@ -5465,7 +5485,7 @@
           "maintenance": 0
         },
         "2026-12-17": {
-          "up": 2,
+          "up": 3,
           "down": 1,
           "maintenance": 0
         }
@@ -6460,6 +6480,11 @@
           "at": "2026-12-17T15:41:15.541Z",
           "status": "up",
           "ms": 729
+        },
+        {
+          "at": "2026-12-17T19:59:52.176Z",
+          "status": "up",
+          "ms": 719
         }
       ]
     },
@@ -6469,7 +6494,7 @@
       "url": "https://status.dashcloudly.com/ja",
       "status": "down",
       "httpStatus": 404,
-      "latencyMs": 239,
+      "latencyMs": 202,
       "history": {
         "2026-10-21": {
           "up": 1,
@@ -6758,7 +6783,7 @@
         },
         "2026-12-17": {
           "up": 0,
-          "down": 3,
+          "down": 4,
           "maintenance": 0
         }
       },
@@ -7752,6 +7777,11 @@
           "at": "2026-12-17T15:41:15.541Z",
           "status": "down",
           "ms": 239
+        },
+        {
+          "at": "2026-12-17T19:59:52.176Z",
+          "status": "down",
+          "ms": 202
         }
       ]
     }
